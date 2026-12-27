@@ -22,9 +22,9 @@ Entusiasta da tecnologia, atualmente cursando <strong>Técnico em Informática</
 
 ## About Me
 
-/> *Técnico em Informática* pelo Instituto Federal Farroupilha – Campus Frederico Westphalen.
-/> Foco em desenvolvimento *back-end*, APIs e infraestrutura.
-/> Ingressando
+- /> *Técnico em Informática* pelo Instituto Federal Farroupilha – Campus Frederico Westphalen.
+- /> Foco em desenvolvimento *back-end*, APIs e infraestrutura.
+- /> Ingressando
 
 ## Skills
 
