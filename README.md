@@ -22,9 +22,9 @@ Entusiasta da tecnologia, atualmente cursando <strong>Técnico em Informática</
 
 ## About Me
 
-- Cursando *Técnico em Informática* pelo IFFar – Campus Frederico Westphalen.
-- Foco em desenvolvimento *back-end*, APIs e infraestrutura.
-- Buscando oportunidade de estágio ou posição júnior em tecnologia.
+/> *Técnico em Informática* pelo Instituto Federal Farroupilha – Campus Frederico Westphalen.
+/> Foco em desenvolvimento *back-end*, APIs e infraestrutura.
+/> Ingressando
 
 ## Skills
 
